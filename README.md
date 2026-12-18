@@ -1,5 +1,8 @@
 # Marinara Image Regeneration
 
+> [!IMPORTANT]
+> This extension is defunct and has been included in the core Marinara Engine app. There is no reason to install it.
+
 ![Image Prompt Regeneration demo](screenshots/demo.gif)
 
 Image Prompt Regeneration is an external extension for [Marinara Engine](https://github.com/Pasta-Devs/Marinara-Engine). It adds AI prompt editing to Marinara's **Regenerate image** dialog, so you can describe a change to an existing illustration or selfie and generate another version of it. You can review the revised prompt before making an image, or revise the prompt and generate the image in one step.
